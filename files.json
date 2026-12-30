@@ -1,4 +1,10 @@
 {
+  
+  "KsuWebUI": {
+    "title": "KernelSU WebUI App",
+    "url": "https://github.com/5ec1cff/KsuWebUIStandalone/releases/download/v1.0/KsuWebUI-1.0-34-release.apk",
+    "isIntent": false
+  },
   "WeCatch": {
     "title": "WeCatch 4.4.5",
     "url": "https://github.com/daydreamer1222/WeCatch-Android/releases/download/v4.4.5/wecatch.apk",
@@ -46,7 +52,17 @@
   },
   "Magisk-v27.2-kitsune-4": {
     "title": "MagiskDelta v27.2-kitsune-4 apk",
-    "url": "https://github.com/1q23lyc45/KitsuneMagisk/releases/download/v27.2-kitsune-4/app-debug.apk",
+    "url": "https://www.mediafire.com/file/pr7jmqvu4oq954s/Magisk-v27.2-kitsune-4.apk/file",
+    "isIntent": false
+  },
+  "lsposed": {
+    "title": "Magisk模組 - LSPosed-v2.0.0-7316-Irena",
+    "url": "https://www.mediafire.com/file/ozi2l0alzyf7f7d/LSPosed-v2.0.0-7316-Irena-release.zip/file",
+    "isIntent": false
+  },
+  "Integrity-Box": {
+    "title": "Magisk模組 - Integrity-Box",
+    "url": "https://github.com/MeowDump/Integrity-Box/releases/latest",
     "isIntent": false
   },
   "Play-Integrity-Fork": {
@@ -57,11 +73,6 @@
   "Play-Integrity-inject": {
     "title": "Magisk模組 - Play Integrity inject",
     "url": "https://github.com/KOWX712/PlayIntegrityFix/releases/latest",
-    "isIntent": false
-  },
-  "lsposed": {
-    "title": "Magisk模組 - LSPosed-v2.0.0-7316-Irena",
-    "url": "https://www.mediafire.com/file/ozi2l0alzyf7f7d/LSPosed-v2.0.0-7316-Irena-release.zip/file",
     "isIntent": false
   },
   "ARCore": {
